@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cockpit de Lançamento</title>
+    </head>
+<body>
+
+    <main id="cockpit-container">
+        
+        <section id="painel-telemetria">
+            <h2>Telemetria</h2>
+            <p><strong>Status:</strong> <span id="display-status">Aguardando Autorização</span></p>
+            <p><strong>Altitude:</strong> <span id="display-altitude">0</span> km</p>
+            <p><strong>Combustível Restante:</strong> <span id="display-combustivel">100</span>%</p>
+        </section>
+
+        <hr>
+
+        <section id="painel-seguranca">
+            <h2>Checklist de Segurança</h2>
+            
+            <div>
+                <input type="checkbox" id="switch-baterias">
+                <label for="switch-baterias">Ligar Baterias Internas</label>
+            </div>
+            
+            <div>
+                <input type="checkbox" id="switch-oxigenio">
+                <label for="switch-oxigenio">Abrir Válvulas de Oxigênio (LOX)</label>
+            </div>
+            
+            <div>
+                <input type="checkbox" id="switch-comunicacao">
+                <label for="switch-comunicacao">Sincronizar Comunicação com a Base</label>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="painel-potencia">
+            <h2>Controles de Voo</h2>
+            
+            <div>
+                <label for="alavanca-carga">Carga de Combustível no Tanque:</label>
+                <input type="range" id="alavanca-carga" min="10" max="100" value="50">
+            </div>
+            
+            <br>
+
+            <div>
+                <label for="alavanca-motor">Potência Inicial dos Motores:</label>
+                <input type="range" id="alavanca-motor" min="0" max="100" value="0">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="painel-acao">
+            <button id="btn-abortar" style="background-color: red; color: white;">ABORTAR</button>
+            <button id="btn-lancar" style="background-color: green; color: white; font-size: 20px; font-weight: bold;">INICIAR LANÇAMENTO</button>
+        </section>
+
+    </main>
+<script src="home.js"></script>
+    </body>
+</html>

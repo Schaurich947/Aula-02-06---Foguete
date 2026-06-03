@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Login</title>
+    <style>
+        /* CSS para esconder a área de login logo que a página carrega */
+        #areaLogin {
+            display: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="telaInicial">
+        <label>SAPF - Acesso Restrito</label>
+        <button id="Login" onclick="botaoLogin()">Realizar
+            Login</button>
+    </div>
+    <div id="areaLogin">
+        <input id="usuarioLogin" type="text" placeholder="Digite seu usuário" required>
+        <input id="usuarioSenha" type="password" placeholder="Digite sua senha" required>
+        <button id="acessarSistema" onclick="validarLogin()">Acessar o Sistema</button>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
